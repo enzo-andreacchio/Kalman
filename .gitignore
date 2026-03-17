@@ -1,0 +1,57 @@
+# ==========================
+# Project specific folders
+# ==========================
+build/
+bin/
+logs/
+log_files/
+
+# Python virtual environment
+python/venv/
+
+# ==========================
+# Python cache / temp files
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# ==========================
+# C++ build artifacts
+# ==========================
+*.o
+*.obj
+*.so
+*.a
+*.out
+*.exe
+*.dll
+*.dylib
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# ==========================
+# Logs and runtime files
+# ==========================
+*.log
+
+# ==========================
+# OS junk
+# ==========================
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Editor files
+# ==========================
+.vscode/
+.idea/
+*.swp
+*.swo

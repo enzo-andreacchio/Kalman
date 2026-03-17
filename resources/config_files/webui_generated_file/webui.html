@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="UTF-8">
+	<title>Sai Interface UI</title>
+
+	<!-- Global and utility stylesheets -->
+	<link rel="stylesheet" href="./css/picnic.min.css" type="text/css">
+	<link rel="stylesheet" href="./css/range_input.css" type="text/css">
+	<link rel="stylesheet" href="./css/global_styles.css" type="text/css">
+	<link rel="stylesheet" href="./css/chosen.min.css" type="text/css">
+	<link rel="stylesheet" href="./bootstrap/css/bootstrap.min.css">
+
+	<!-- External library includes -->
+	<script src="./js/library/jquery-3.3.1.min.js" type="text/javascript"></script>
+	<script src="./js/library/chosen.jquery.min.js" type="text/javascript"></script>
+	<script src="./js/library/plotly.min.js" type="text/javascript"></script>
+	<script src="./js/library/socket.io.js" type="text/javascript"></script>
+	<script src="./bootstrap/js/bootstrap.bundle.min.js"></script>
+
+	<!-- global execution scripts -->
+	<script type="module" src="./js/index.js"></script>
+</head>
+
+<body>
+	<div class="row my-3 justify-content-center">
+		<div class="col-6">
+			<sai-interfaces-config-selector config_key="::sai-interfaces-webui::config_file_name"
+				reset_key="::sai-interfaces-webui::reset" />
+		</div>
+		<div class="col-auto">
+			<sai-interfaces-plot-button />
+		</div>
+	</div>
+
+<div class='row mx-3'>
+<sai-interfaces-tabs name='Robot_names16807' color='#b30000'>
+<sai-interfaces-tab-content name='ocean1k'>
+<div class='row my-3'>
+<sai-interfaces-robot-controller robotName='ocean1k'
+redisPrefix='sai'
+controllerNames='["joint_controller"]'
+controllerTaskNames='[["joint_task"]]'
+controllerTaskTypes='[["joint_task"]]'
+controllerTaskSelections='[[[]]]'
+lowerJointLimits='[-0.700000]'
+upperJointLimits='[1.000000]'
+jointNames='["RA_joint_base_1"]'
+minGoalPositions=[[[]]]
+maxGoalPositions=[[[]]]
+minDesiredForces=[[[]]]
+maxDesiredForces=[[[]]]
+minDesiredMoments=[[[]]]
+maxDesiredMoments=[[[]]] />
+</div>
+</sai-interfaces-tab-content>
+<sai-interfaces-tab-content name='Simviz'>
+<div class='row my-3'>
+<sai-interfaces-simviz
+redisPrefix='sai'
+modelNames='["ocean1k","Box1"]'
+modelTypes='["robot","object"]' />
+</div>
+</sai-interfaces-tab-content>
+</sai-interfaces-tabs>
+</div>
+</body>
+
+</html>
